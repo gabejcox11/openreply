@@ -1,1 +1,2 @@
+@OUR-SETUP.md
 @AGENTS.md
